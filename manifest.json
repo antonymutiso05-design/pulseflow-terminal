@@ -1,0 +1,16 @@
+{
+  "name": "PulseFlow Terminal",
+  "short_name": "PulseFlow",
+  "description": "Smart Multi-Account & AI Deriv Trading Terminal",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/6001/6001527.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
